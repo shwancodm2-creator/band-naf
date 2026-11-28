@@ -1,0 +1,41 @@
+{
+  "artworks": [
+    {
+      "image": "../assets/images/gallery/artworks/artwork-01.jpg"
+    },
+    {
+      "image": "../assets/images/gallery/artworks/artwork-02.jpg"
+    },
+    {
+      "image": "../assets/images/gallery/artworks/artwork-03.jpg"
+    },
+    {
+      "image": "../assets/images/gallery/artworks/artwork-04.jpg"
+    },
+    {
+      "image": "../assets/images/gallery/artworks/artwork-05.jpg"
+    }
+  ],
+  "performances": [
+    {
+      "image": "../assets/images/gallery/performances/performance-01.jpg"
+    },
+    {
+      "image": "../assets/images/gallery/performances/performance-02.jpg"
+    },
+    {
+      "image": "../assets/images/gallery/performances/performance-03.jpg"
+    }
+  ],
+  "backstage": [
+    {
+      "image": "../assets/images/gallery/backstage/backstage-01.jpg"
+    },
+    {
+      "image": "../assets/images/gallery/backstage/backstage-02.jpg"
+    },
+    {
+      "image": "../assets/images/gallery/backstage/backstage-03.jpg"
+    }
+  ]
+}

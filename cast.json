@@ -1,0 +1,42 @@
+{
+  "actors": [
+    {
+      "name": "بازیگر اول",
+      "role": "بازیگر",
+      "image": "../assets/images/actors/actor-01.jpg",
+      "description": "معرفی و توضیحات بازیگر اول در این قسمت قرار می‌گیرد."
+    },
+    {
+      "name": "بازیگر دوم",
+      "role": "بازیگر",
+      "image": "../assets/images/actors/actor-02.jpg",
+      "description": "معرفی و توضیحات بازیگر دوم در این قسمت قرار می‌گیرد."
+    },
+    {
+      "name": "بازیگر سوم",
+      "role": "بازیگر",
+      "image": "../assets/images/actors/actor-03.jpg",
+      "description": "معرفی و توضیحات بازیگر سوم در این قسمت قرار می‌گیرد."
+    }
+  ],
+  "crew": [
+    {
+      "name": "عضو اول گروه",
+      "role": "کارگردان",
+      "image": "../assets/images/crew/crew-01.jpg",
+      "description": "معرفی و توضیحات عضو اول گروه در این قسمت قرار می‌گیرد."
+    },
+    {
+      "name": "عضو دوم گروه",
+      "role": "نویسنده",
+      "image": "../assets/images/crew/crew-02.jpg",
+      "description": "معرفی و توضیحات عضو دوم گروه در این قسمت قرار می‌گیرد."
+    },
+    {
+      "name": "عضو سوم گروه",
+      "role": "عوامل اجرایی",
+      "image": "../assets/images/crew/crew-03.jpg",
+      "description": "معرفی و توضیحات عضو سوم گروه در این قسمت قرار می‌گیرد."
+    }
+  ]
+}

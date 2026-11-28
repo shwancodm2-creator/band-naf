@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#090909" />
+
+    <title>موسیقی نمایش | بند ناف</title>
+
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+
+  <body class="loading">
+    <div id="loader">
+      <div class="loader-inner">
+        <div class="loader-mark">بند ناف</div>
+        <div class="loader-line"></div>
+        <div class="loader-caption">AN EXPERIENCE IS ABOUT TO BEGIN</div>
+      </div>
+    </div>
+
+    <header>
+      <div class="brand">BAND NAF / 01</div>
+      <div class="header-note">THEATRE EXPERIENCE</div>
+    </header>
+
+    <main class="page-shell">
+      <section class="page-heading reveal">
+        <div class="kicker">SOUNDTRACK</div>
+        <h1>موسیقی نمایش</h1>
+      </section>
+
+      <section class="page-content reveal">
+        <!-- Music Categories -->
+
+        <div class="music-category-select">
+          <button
+            class="music-category-button active"
+            data-category="original"
+            type="button"
+          >
+            <span class="music-category-icon">♫</span>
+
+            <span>
+              <strong class="music-category-title">
+                موسیقی‌های اورجینال
+              </strong>
+
+              <small class="music-category-subtitle"> ORIGINAL MUSIC </small>
+            </span>
+          </button>
+
+          <button
+            class="music-category-button"
+            data-category="covers"
+            type="button"
+          >
+            <span class="music-category-icon">♬</span>
+
+            <span>
+              <strong class="music-category-title">
+                موسیقی‌های کاور شده
+              </strong>
+
+              <small class="music-category-subtitle"> COVER MUSIC </small>
+            </span>
+          </button>
+        </div>
+
+        <!-- Music Player -->
+
+        <div class="music-explorer" id="musicExplorer" hidden>
+          <div class="music-player">
+            <div class="music-player-art">
+              <span class="music-note">♫</span>
+              <span class="music-art-caption">BAND NAF</span>
+            </div>
+
+            <div class="music-player-info">
+              <div class="music-label" id="musicCategoryLabel">
+                ORIGINAL MUSIC
+              </div>
+
+              <h2 id="selectedMusicTitle">نام موسیقی</h2>
+
+              <p id="selectedMusicArtist">نام آهنگ‌ساز</p>
+
+              <audio id="selectedAudio" controls preload="metadata">
+                مرورگر شما از پخش فایل صوتی پشتیبانی نمی‌کند.
+              </audio>
+            </div>
+          </div>
+
+          <!-- Music List -->
+
+          <div class="music-selection">
+            <div class="music-selection-heading">
+              <h2>فهرست موسیقی‌ها</h2>
+            </div>
+
+            <div class="music-list" id="musicList"></div>
+          </div>
+        </div>
+
+        <a class="page-back" href="../index.html"> ← بازگشت به صفحه اصلی </a>
+      </section>
+    </main>
+
+    <footer>
+      <span>© 2026 BAND NAF — THEATRE EXPERIENCE</span>
+      <span>یک تجربه دیجیتال برای معرفی یک اجرای زنده</span>
+    </footer>
+
+    <script src="../js/main.js" defer></script>
+    <script src="../js/music.js" defer></script>
+  </body>
+</html>

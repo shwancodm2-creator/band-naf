@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#090909" />
+    <title>بازیگران و عوامل | بند ناف</title>
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body class="loading">
+    <div id="loader">
+      <div class="loader-inner">
+        <div class="loader-mark">بند ناف</div>
+        <div class="loader-line"></div>
+        <div class="loader-caption">AN EXPERIENCE IS ABOUT TO BEGIN</div>
+      </div>
+    </div>
+
+    <header>
+      <div class="brand">BAND NAF / 01</div>
+      <div class="header-note">THEATRE EXPERIENCE</div>
+    </header>
+
+    <main class="page-shell">
+      <section class="page-heading reveal">
+        <div class="kicker">CAST & CREW</div>
+        <h1>بازیگران و عوامل</h1>
+      </section>
+
+      <section class="page-content reveal">
+        <!-- انتخاب دسته -->
+        <div class="cast-category-select">
+          <button class="cast-category-button" data-category="actors">
+            <span class="cast-category-icon">♟</span>
+            <span class="cast-category-title">بازیگران</span>
+            <span class="cast-category-subtitle">ACTORS</span>
+          </button>
+
+          <button class="cast-category-button" data-category="crew">
+            <span class="cast-category-icon">🎬</span>
+            <span class="cast-category-title">عوامل</span>
+            <span class="cast-category-subtitle">CREW</span>
+          </button>
+        </div>
+
+        <!-- محیط انتخاب افراد -->
+        <section class="cast-explorer" id="castExplorer" hidden>
+          <!-- تصویر و اطلاعات فرد انتخاب شده -->
+          <div class="cast-stage">
+            <div class="cast-stage-image-wrap">
+              <img id="selectedPersonImage" src="" alt="" />
+            </div>
+
+            <div class="cast-stage-info">
+              <span id="selectedPersonRole"></span>
+              <h2 id="selectedPersonName"></h2>
+              <p id="selectedPersonDescription"></p>
+            </div>
+          </div>
+
+          <!-- نوار انتخاب افراد -->
+          <div class="cast-selection">
+            <div class="cast-selection-heading">
+              <span>انتخاب افراد</span>
+              <span id="castCategoryLabel"></span>
+            </div>
+
+            <div class="cast-rail">
+              <button class="cast-arrow" id="castPrev" aria-label="فرد قبلی">
+                ❮
+              </button>
+
+              <div class="cast-thumbnails" id="castThumbnails"></div>
+
+              <button class="cast-arrow" id="castNext" aria-label="فرد بعدی">
+                ❯
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <a class="page-back" href="../index.html"> ← بازگشت به صفحه اصلی </a>
+      </section>
+    </main>
+
+    <footer>
+      <span>© 2026 BAND NAF — THEATRE EXPERIENCE</span>
+      <span>یک تجربه دیجیتال برای معرفی یک اجرای زنده</span>
+    </footer>
+
+    <script src="../js/main.js" defer></script>
+    <script src="../js/cast.js" defer></script>
+  </body>
+</html>

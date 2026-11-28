@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#090909" />
+
+    <title>گالری تصاویر | بند ناف</title>
+
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+
+  <body class="loading">
+    <div id="loader">
+      <div class="loader-inner">
+        <div class="loader-mark">بند ناف</div>
+        <div class="loader-line"></div>
+        <div class="loader-caption">AN EXPERIENCE IS ABOUT TO BEGIN</div>
+      </div>
+    </div>
+
+    <header>
+      <div class="brand">BAND NAF / 01</div>
+      <div class="header-note">THEATRE EXPERIENCE</div>
+    </header>
+
+    <main class="page-shell">
+      <section class="page-heading reveal">
+        <div class="kicker">GALLERY</div>
+        <h1>گالری تصاویر</h1>
+      </section>
+
+      <section class="page-content reveal">
+        <!-- Category Selection -->
+
+        <div class="gallery-category-select">
+          <button
+            class="gallery-category-button active"
+            data-category="artworks"
+            type="button"
+          >
+            <span class="gallery-category-icon">✦</span>
+
+            <span>
+              <strong class="gallery-category-title"> آرت‌ورک‌ها </strong>
+
+              <small class="gallery-category-subtitle"> ARTWORKS </small>
+            </span>
+          </button>
+
+          <button
+            class="gallery-category-button"
+            data-category="performances"
+            type="button"
+          >
+            <span class="gallery-category-icon">▣</span>
+
+            <span>
+              <strong class="gallery-category-title"> عکس‌های نمایش </strong>
+
+              <small class="gallery-category-subtitle"> PERFORMANCE </small>
+            </span>
+          </button>
+
+          <button
+            class="gallery-category-button"
+            data-category="backstage"
+            type="button"
+          >
+            <span class="gallery-category-icon">◈</span>
+
+            <span>
+              <strong class="gallery-category-title"> عکس‌های پشت صحنه </strong>
+
+              <small class="gallery-category-subtitle"> BACKSTAGE </small>
+            </span>
+          </button>
+        </div>
+
+        <!-- Gallery Explorer -->
+
+        <div class="gallery-explorer" id="galleryExplorer" hidden>
+          <div class="gallery-stage">
+            <div class="gallery-stage-image-wrap">
+              <img
+                id="selectedGalleryImage"
+                src=""
+                alt="تصویر انتخاب شده از گالری"
+              />
+            </div>
+          </div>
+
+          <!-- Thumbnail Selection -->
+
+          <div class="gallery-selection">
+            <div class="gallery-selection-heading">
+              <h2>انتخاب تصویر</h2>
+            </div>
+
+            <div class="gallery-rail">
+              <button
+                class="gallery-arrow"
+                id="galleryPrev"
+                type="button"
+                aria-label="تصویر قبلی"
+              >
+                ❮
+              </button>
+
+              <div class="gallery-thumbnails" id="galleryThumbnails"></div>
+
+              <button
+                class="gallery-arrow"
+                id="galleryNext"
+                type="button"
+                aria-label="تصویر بعدی"
+              >
+                ❯
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <a class="page-back" href="../index.html"> ← بازگشت به صفحه اصلی </a>
+      </section>
+    </main>
+
+    <footer>
+      <span>© 2026 BAND NAF — THEATRE EXPERIENCE</span>
+      <span>یک تجربه دیجیتال برای معرفی یک اجرای زنده</span>
+    </footer>
+
+    <script src="../js/main.js" defer></script>
+    <script src="../js/gallery.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#090909" />
+
+    <title>ویدیوها | بند ناف</title>
+
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+
+  <body class="loading">
+    <div id="loader">
+      <div class="loader-inner">
+        <div class="loader-mark">بند ناف</div>
+        <div class="loader-line"></div>
+        <div class="loader-caption">AN EXPERIENCE IS ABOUT TO BEGIN</div>
+      </div>
+    </div>
+
+    <header>
+      <div class="brand">BAND NAF / 01</div>
+      <div class="header-note">THEATRE EXPERIENCE</div>
+    </header>
+
+    <main class="page-shell">
+      <section class="page-heading reveal">
+        <div class="kicker">VIDEOS</div>
+        <h1>ویدیوها</h1>
+      </section>
+
+      <section class="page-content reveal">
+        <!-- Video Categories -->
+
+        <div class="video-category-select">
+          <button
+            class="video-category-button active"
+            data-category="teasers"
+            type="button"
+          >
+            <span class="video-category-icon">▶</span>
+
+            <span>
+              <strong class="video-category-title">تیزرها</strong>
+              <small class="video-category-subtitle">TEASERS</small>
+            </span>
+          </button>
+
+          <button
+            class="video-category-button"
+            data-category="videoArts"
+            type="button"
+          >
+            <span class="video-category-icon">◈</span>
+
+            <span>
+              <strong class="video-category-title">ویدیو آرت‌ها</strong>
+              <small class="video-category-subtitle">VIDEO ARTS</small>
+            </span>
+          </button>
+        </div>
+
+        <!-- Video Explorer -->
+
+        <div class="video-explorer" id="videoExplorer" hidden>
+          <div class="video-stage">
+            <video
+              id="selectedVideo"
+              controls
+              playsinline
+              preload="metadata"
+              poster=""
+            >
+              مرورگر شما از پخش ویدیو پشتیبانی نمی‌کند.
+            </video>
+          </div>
+
+          <!-- Video Thumbnails -->
+
+          <div class="video-selection">
+            <div class="video-selection-heading">
+              <h2>انتخاب ویدیو</h2>
+            </div>
+
+            <div class="video-rail">
+              <button
+                class="video-arrow"
+                id="videoPrev"
+                type="button"
+                aria-label="ویدیوی قبلی"
+              >
+                ❮
+              </button>
+
+              <div class="video-thumbnails" id="videoThumbnails"></div>
+
+              <button
+                class="video-arrow"
+                id="videoNext"
+                type="button"
+                aria-label="ویدیوی بعدی"
+              >
+                ❯
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <a class="page-back" href="../index.html"> ← بازگشت به صفحه اصلی </a>
+      </section>
+    </main>
+
+    <footer>
+      <span>© 2026 BAND NAF — THEATRE EXPERIENCE</span>
+      <span>یک تجربه دیجیتال برای معرفی یک اجرای زنده</span>
+    </footer>
+
+    <script src="../js/main.js" defer></script>
+    <script src="../js/videos.js" defer></script>
+  </body>
+</html>

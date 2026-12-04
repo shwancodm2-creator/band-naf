@@ -16,7 +16,73 @@ const nextButton = document.getElementById("galleryNext");
 
 let currentCategory = "artworks";
 let currentIndex = 0;
+const lightbox = document.getElementById("galleryLightbox");
+const lightboxImage = document.getElementById("galleryLightboxImage");
 
+const lightboxClose = document.getElementById("galleryLightboxClose");
+const lightboxPrev = document.getElementById("galleryLightboxPrev");
+const lightboxNext = document.getElementById("galleryLightboxNext");
+
+function openLightbox() {
+  if (!selectedImage.src) return;
+
+  lightboxImage.src = selectedImage.src;
+  lightboxImage.alt = selectedImage.alt;
+
+  lightbox.hidden = false;
+  document.body.style.overflow = "hidden";
+}
+
+function closeLightbox() {
+  lightbox.hidden = true;
+  document.body.style.overflow = "";
+}
+
+function changeLightboxImage(direction) {
+  const images = galleryData[currentCategory];
+
+  if (!images.length) return;
+
+  const newIndex = (currentIndex + direction + images.length) % images.length;
+
+  renderImage(newIndex);
+
+  lightboxImage.src = selectedImage.src;
+  lightboxImage.alt = selectedImage.alt;
+}
+
+selectedImage.addEventListener("click", openLightbox);
+
+selectedImage.addEventListener("keydown", (event) => {
+  if (event.key === "Enter" || event.key === " ") {
+    event.preventDefault();
+    openLightbox();
+  }
+});
+
+lightboxClose.addEventListener("click", closeLightbox);
+
+lightboxPrev.addEventListener("click", () => {
+  changeLightboxImage(-1);
+});
+
+lightboxNext.addEventListener("click", () => {
+  changeLightboxImage(1);
+});
+
+lightbox.addEventListener("click", (event) => {
+  if (event.target === lightbox) {
+    closeLightbox();
+  }
+});
+
+document.addEventListener("keydown", (event) => {
+  if (lightbox.hidden) return;
+
+  if (event.key === "Escape") closeLightbox();
+  if (event.key === "ArrowRight") changeLightboxImage(-1);
+  if (event.key === "ArrowLeft") changeLightboxImage(1);
+});
 async function loadGalleryData() {
   try {
     const response = await fetch("../assets/data/gallery.json");

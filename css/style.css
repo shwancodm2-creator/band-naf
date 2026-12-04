@@ -1955,3 +1955,246 @@ footer {
     font-size: 13px;
   }
 }
+/* ==============================
+   GALLERY FULLSCREEN LIGHTBOX
+============================== */
+
+.gallery-clickable-image {
+  cursor: zoom-in;
+}
+
+.gallery-lightbox[hidden] {
+  display: none !important;
+}
+
+.gallery-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: rgba(0, 0, 0, 0.97);
+  padding: 55px 65px;
+}
+
+.gallery-lightbox img {
+  display: block;
+
+  max-width: 100%;
+  max-height: 100%;
+
+  width: auto;
+  height: auto;
+
+  object-fit: contain;
+}
+
+.gallery-lightbox-close {
+  position: absolute;
+  top: 18px;
+  right: 24px;
+
+  width: 45px;
+  height: 45px;
+
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.08);
+  color: white;
+
+  font-size: 32px;
+  cursor: pointer;
+}
+
+.gallery-lightbox-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+
+  width: 45px;
+  height: 55px;
+
+  border: none;
+  border-radius: 8px;
+
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.gallery-lightbox-prev {
+  right: 12px;
+}
+
+.gallery-lightbox-next {
+  left: 12px;
+}
+
+.gallery-lightbox button:hover {
+  background: rgba(255, 255, 255, 0.22);
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+  .gallery-lightbox {
+    padding: 55px 12px;
+  }
+
+  .gallery-lightbox img {
+    width: 100%;
+    max-height: 85vh;
+    object-fit: contain;
+  }
+
+  .gallery-lightbox-close {
+    top: 12px;
+    right: 12px;
+  }
+
+  .gallery-lightbox-arrow {
+    width: 36px;
+    height: 45px;
+    font-size: 19px;
+  }
+
+  .gallery-lightbox-prev {
+    right: 5px;
+  }
+
+  .gallery-lightbox-next {
+    left: 5px;
+  }
+}
+
+/* =========================================
+   MOBILE IMAGE & LAYOUT FIX
+   BAND NAF
+========================================= */
+
+@media (max-width: 700px) {
+  /* پس‌زمینه لودر و صفحه اصلی */
+  #loader,
+  .hero {
+    background-size: auto, auto, contain;
+    background-position: center, center, center;
+    background-repeat: no-repeat;
+    background-color: #090909;
+  }
+
+  /* پس‌زمینه بخش معرفی و منو */
+  .intro,
+  .menu-section {
+    background-size: auto, contain;
+    background-position:
+      center,
+      center top;
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+    background-color: #090909;
+  }
+
+  /* صفحه اصلی */
+  .hero {
+    height: auto;
+    min-height: 100svh;
+    padding: 90px 16px;
+  }
+
+  .hero-content {
+    width: 100%;
+    padding: 20px 10px;
+  }
+
+  .production-credits {
+    max-width: 100%;
+    padding: 0 12px;
+    font-size: 12px;
+  }
+
+  /* صفحات داخلی */
+  .page-content {
+    width: calc(100% - 32px);
+  }
+
+  .page-heading {
+    padding-right: 16px;
+    padding-left: 16px;
+  }
+
+  /* تصویر اصلی بازیگران و عوامل */
+  .cast-stage-image-wrap {
+    height: 65svh;
+    min-height: 260px;
+    max-height: 520px;
+  }
+
+  #selectedPersonImage {
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    max-height: none;
+    object-fit: contain;
+    background: #080808;
+  }
+
+  /* تصویر اصلی گالری */
+  .gallery-stage-image-wrap {
+    height: auto;
+    min-height: 0;
+    max-height: 75svh;
+  }
+
+  #selectedGalleryImage {
+    width: 100%;
+    height: auto;
+    max-height: 75svh;
+    object-fit: contain;
+  }
+
+  /* تصاویر بندانگشتی */
+  .cast-thumbnail img,
+  .gallery-thumbnail img,
+  .video-thumbnail img {
+    object-fit: contain;
+    background: #080808;
+  }
+
+  /* ویدیو */
+  #selectedVideo {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+  }
+}
+
+/* گوشی‌های کوچک‌تر */
+@media (max-width: 480px) {
+  .hero h1 {
+    font-size: clamp(3.2rem, 15vw, 5rem);
+  }
+
+  .intro {
+    padding: 80px 20px;
+  }
+
+  .menu-section {
+    padding: 80px 16px;
+  }
+
+  .page-heading h1 {
+    font-size: clamp(2rem, 10vw, 3rem);
+  }
+
+  footer {
+    flex-direction: column;
+    text-align: center;
+    gap: 12px;
+  }
+}

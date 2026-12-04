@@ -24,13 +24,13 @@
       "name": "عضو اول گروه",
       "role": "کارگردان",
       "image": "../assets/images/crew/crew-01.jpg",
-      "description": "معرفی و توضیحات عضو اول گروه در این قسمت قرار می‌گیرد."
+      "description": ""
     },
     {
       "name": "عضو دوم گروه",
-      "role": "نویسنده",
+      "role": "دستیار کارگردان",
       "image": "../assets/images/crew/crew-02.jpg",
-      "description": "معرفی و توضیحات عضو دوم گروه در این قسمت قرار می‌گیرد."
+      "description": ""
     },
     {
       "name": "عضو سوم گروه",

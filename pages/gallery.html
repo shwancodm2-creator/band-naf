@@ -86,6 +86,10 @@
                 id="selectedGalleryImage"
                 src=""
                 alt="تصویر انتخاب شده از گالری"
+                class="gallery-clickable-image"
+                role="button"
+                tabindex="0"
+                aria-label="نمایش تصویر در اندازه تمام صفحه"
               />
             </div>
           </div>
@@ -129,7 +133,38 @@
       <span>© 2026 BAND NAF — THEATRE EXPERIENCE</span>
       <span>یک تجربه دیجیتال برای معرفی یک اجرای زنده</span>
     </footer>
+    <!-- Fullscreen Image Viewer -->
 
+    <div class="gallery-lightbox" id="galleryLightbox" hidden>
+      <button
+        class="gallery-lightbox-close"
+        id="galleryLightboxClose"
+        type="button"
+        aria-label="بستن تصویر"
+      >
+        ×
+      </button>
+
+      <button
+        class="gallery-lightbox-arrow gallery-lightbox-prev"
+        id="galleryLightboxPrev"
+        type="button"
+        aria-label="تصویر قبلی"
+      >
+        ❮
+      </button>
+
+      <img id="galleryLightboxImage" src="" alt="نمایش تمام صفحه تصویر" />
+
+      <button
+        class="gallery-lightbox-arrow gallery-lightbox-next"
+        id="galleryLightboxNext"
+        type="button"
+        aria-label="تصویر بعدی"
+      >
+        ❯
+      </button>
+    </div>
     <script src="../js/main.js" defer></script>
     <script src="../js/gallery.js" defer></script>
   </body>

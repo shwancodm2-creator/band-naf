@@ -2198,3 +2198,178 @@ footer {
     gap: 12px;
   }
 }
+
+/* =====================================
+   BAND NAF - 9 PIECE PUZZLE LOGO
+===================================== */
+
+.loader-logo-wrap {
+  position: relative;
+  width: min(380px, 80vw);
+  aspect-ratio: 1890 / 2048;
+  margin: 0 auto 15px;
+  overflow: hidden;
+}
+
+.loader-logo-piece {
+  position: absolute;
+  width: 33.333333%;
+  height: 33.333333%;
+
+  background-image: url("../assets/images/logo-band-naf.webp");
+  background-repeat: no-repeat;
+  background-size: 300% 300%;
+
+  opacity: 0;
+  transform-origin: center;
+  animation: puzzleAssemble 1.15s cubic-bezier(0.16, 0.8, 0.25, 1) forwards;
+}
+
+/* موقعیت قطعات */
+
+.piece-1 {
+  left: 0;
+  top: 0;
+  background-position: 0 0;
+  --x: -180px;
+  --y: -140px;
+  --r: -18deg;
+  animation-delay: 0.15s;
+}
+
+.piece-2 {
+  left: 33.333333%;
+  top: 0;
+  background-position: 50% 0;
+  --x: 0;
+  --y: -220px;
+  --r: 12deg;
+  animation-delay: 0.35s;
+}
+
+.piece-3 {
+  left: 66.666667%;
+  top: 0;
+  background-position: 100% 0;
+  --x: 190px;
+  --y: -130px;
+  --r: 20deg;
+  animation-delay: 0.55s;
+}
+
+.piece-4 {
+  left: 0;
+  top: 33.333333%;
+  background-position: 0 50%;
+  --x: -220px;
+  --y: 0;
+  --r: -14deg;
+  animation-delay: 0.75s;
+}
+
+.piece-5 {
+  left: 33.333333%;
+  top: 33.333333%;
+  background-position: 50% 50%;
+  --x: 0;
+  --y: 160px;
+  --r: 25deg;
+  animation-delay: 0.95s;
+}
+
+.piece-6 {
+  left: 66.666667%;
+  top: 33.333333%;
+  background-position: 100% 50%;
+  --x: 220px;
+  --y: 0;
+  --r: 16deg;
+  animation-delay: 1.15s;
+}
+
+.piece-7 {
+  left: 0;
+  top: 66.666667%;
+  background-position: 0 100%;
+  --x: -170px;
+  --y: 150px;
+  --r: 18deg;
+  animation-delay: 1.35s;
+}
+
+.piece-8 {
+  left: 33.333333%;
+  top: 66.666667%;
+  background-position: 50% 100%;
+  --x: 0;
+  --y: 220px;
+  --r: -16deg;
+  animation-delay: 1.55s;
+}
+
+.piece-9 {
+  left: 66.666667%;
+  top: 66.666667%;
+  background-position: 100% 100%;
+  --x: 180px;
+  --y: 150px;
+  --r: -20deg;
+  animation-delay: 1.75s;
+}
+
+/* حرکت قطعات به محل نهایی */
+
+@keyframes puzzleAssemble {
+  0% {
+    opacity: 0;
+    transform: translate(var(--x), var(--y)) rotate(var(--r)) scale(0.65);
+  }
+
+  70% {
+    opacity: 1;
+    transform: translate(0, 0) rotate(0) scale(1.04);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translate(0, 0) rotate(0) scale(1);
+  }
+}
+
+/* ظاهر شدن زیرنویس بعد از تکمیل لوگو */
+
+.loader-subtitle {
+  opacity: 0;
+  animation: subtitleAfterLogo 1s ease 2.9s forwards;
+}
+
+@keyframes subtitleAfterLogo {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* نمایش در موبایل */
+
+@media (max-width: 480px) {
+  .loader-logo-wrap {
+    width: 85vw;
+  }
+}
+
+/* احترام به تنظیمات کاهش حرکت */
+
+@media (prefers-reduced-motion: reduce) {
+  .loader-logo-piece,
+  .loader-subtitle {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+}

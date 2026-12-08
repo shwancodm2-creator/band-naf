@@ -9,6 +9,11 @@
       "title": "موسیقی اورجینال شماره ۲",
       "artist": "نام آهنگ‌ساز",
       "audio": "../assets/audio/original/track-02.mp3"
+    },
+    {
+      "title": "موسیقی اورجینال شماره ۳",
+      "artist": "نام آهنگ‌ساز",
+      "audio": "../assets/audio/original/track-03.mp3"
     }
   ],
   "covers": [
@@ -21,6 +26,11 @@
       "title": "موسیقی کاور شماره ۲",
       "artist": "نام اجراکننده",
       "audio": "../assets/audio/covers/cover-02.mp3"
+    },
+    {
+      "title": "موسیقی کاور شماره ۳",
+      "artist": "نام اجراکننده",
+      "audio": "../assets/audio/covers/cover-03.mp3"
     }
   ]
 }

@@ -17,6 +17,36 @@
       "role": "بازیگر",
       "image": "../assets/images/actors/actor-03.jpg",
       "description": "معرفی و توضیحات بازیگر سوم در این قسمت قرار می‌گیرد."
+    },
+    {
+      "name": "بازیگر چهارم",
+      "role": "بازیگر",
+      "image": "../assets/images/actors/actor-04.jpg",
+      "description": "معرفی و توضیحات بازیگر سوم در این قسمت قرار می‌گیرد."
+    },
+    {
+      "name": "بازیگر پنجم",
+      "role": "بازیگر",
+      "image": "../assets/images/actors/actor-05.jpg",
+      "description": "معرفی و توضیحات بازیگر سوم در این قسمت قرار می‌گیرد."
+    },
+    {
+      "name": "بازیگر ششم",
+      "role": "بازیگر",
+      "image": "../assets/images/actors/actor-06.jpg",
+      "description": "معرفی و توضیحات بازیگر سوم در این قسمت قرار می‌گیرد."
+    },
+    {
+      "name": "بازیگر هفتم",
+      "role": "بازیگر",
+      "image": "../assets/images/actors/actor-07.jpg",
+      "description": "معرفی و توضیحات بازیگر سوم در این قسمت قرار می‌گیرد."
+    },
+    {
+      "name": "بازیگر هشتم",
+      "role": "بازیگر",
+      "image": "../assets/images/actors/actor-08.jpg",
+      "description": "معرفی و توضیحات بازیگر سوم در این قسمت قرار می‌گیرد."
     }
   ],
   "crew": [
@@ -28,14 +58,80 @@
     },
     {
       "name": "عضو دوم گروه",
-      "role": "دستیار کارگردان",
+      "role": "نویسنده",
       "image": "../assets/images/crew/crew-02.jpg",
       "description": ""
     },
     {
       "name": "عضو سوم گروه",
-      "role": "عوامل اجرایی",
+      "role": "دستیار کارگردان اول",
+      "image": "../assets/images/crew/crew-04.jpg",
+      "description": "معرفی و توضیحات عضو سوم گروه در این قسمت قرار می‌گیرد."
+    },
+    {
+      "name": "عضو چهارم گروه",
+      "role": "دستیار کارگردان دوم",
+      "image": "../assets/images/crew/crew-06.jpg",
+      "description": "معرفی و توضیحات عضو سوم گروه در این قسمت قرار می‌گیرد."
+    },
+    {
+      "name": "عضو پنجم گروه",
+      "role": "برنامه نویس سایت بند ناف",
+      "image": "../assets/images/crew/crew-07.jpg",
+      "description": "معرفی و توضیحات عضو سوم گروه در این قسمت قرار می‌گیرد."
+    },
+    {
+      "name": "عضو ششم گروه ",
+      "role": "تدوینگر",
+      "image": "../assets/images/crew/crew-08.jpg",
+      "description": "معرفی و توضیحات عضو سوم گروه در این قسمت قرار می‌گیرد."
+    },
+    {
+      "name": "عضو هفتم گروه",
+      "role": "آهنگساز و نوازنده گیتار الکتریک و نوازنده کیبورد",
+      "image": "../assets/images/crew/crew-09.jpg",
+      "description": "معرفی و توضیحات عضو سوم گروه در این قسمت قرار می‌گیرد."
+    },
+    {
+      "name": "عضو هشتم گروه ",
+      "role": "طراح نور",
+      "image": "../assets/images/crew/crew-10.jpg",
+      "description": "معرفی و توضیحات عضو سوم گروه در این قسمت قرار می‌گیرد."
+    },
+    {
+      "name": "عضو نهم گروه",
+      "role": "طراح کانسپت آرت",
+      "image": "../assets/images/crew/crew-11.jpg",
+      "description": "معرفی و توضیحات عضو سوم گروه در این قسمت قرار می‌گیرد."
+    },
+    {
+      "name": "عضو دهم گروه",
+      "role": "آهنگساز و نوازنده گیتار الکتریک",
+      "image": "../assets/images/crew/crew-12.jpg",
+      "description": "معرفی و توضیحات عضو سوم گروه در این قسمت قرار می‌گیرد."
+    },
+    {
+      "name": "عضو یازدهم گروه ",
+      "role": "دستیار نور",
+      "image": "../assets/images/crew/crew-13.jpg",
+      "description": "معرفی و توضیحات عضو سوم گروه در این قسمت قرار می‌گیرد."
+    },
+    {
+      "name": "عضو دوازدهم گروه",
+      "role": "طراح دکور",
       "image": "../assets/images/crew/crew-03.jpg",
+      "description": "معرفی و توضیحات عضو سوم گروه در این قسمت قرار می‌گیرد."
+    },
+    {
+      "name": "عضو سیزدهم گروه",
+      "role": "طراح لباس",
+      "image": "../assets/images/crew/crew-05.jpg",
+      "description": "معرفی و توضیحات عضو سوم گروه در این قسمت قرار می‌گیرد."
+    },
+    {
+      "name": "عضو چهاردم گروه",
+      "role": "اجرای دکور",
+      "image": "../assets/images/crew/crew-14.jpg",
       "description": "معرفی و توضیحات عضو سوم گروه در این قسمت قرار می‌گیرد."
     }
   ]

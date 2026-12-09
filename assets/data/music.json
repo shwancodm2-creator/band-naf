@@ -2,35 +2,40 @@
   "original": [
     {
       "title": "موسیقی اورجینال شماره ۱",
-      "artist": "نام آهنگ‌ساز",
+      "artist": "نام آهنگ‌ساز : پرهام حاجی رستمی و ماردین محمدی",
       "audio": "../assets/audio/original/track-01.mp3"
     },
     {
       "title": "موسیقی اورجینال شماره ۲",
-      "artist": "نام آهنگ‌ساز",
-      "audio": "../assets/audio/original/track-02.mp3"
+      "artist": "نام آهنگ‌ساز : پرهام حاجی رستمی و ماردین محمدی",
+      "audio": "../assets/audio/original/track-01.mp3"
     },
     {
       "title": "موسیقی اورجینال شماره ۳",
-      "artist": "نام آهنگ‌ساز",
-      "audio": "../assets/audio/original/track-03.mp3"
+      "artist": "نام آهنگ‌ساز : پرهام حاجی رستمی و ماردین محمدی",
+      "audio": "../assets/audio/original/track-01.mp3"
     }
   ],
   "covers": [
     {
       "title": "موسیقی کاور شماره ۱",
-      "artist": "نام اجراکننده",
+      "artist": "نام آهنگ‌ساز : پرهام حاجی رستمی و ماردین محمدی",
       "audio": "../assets/audio/covers/cover-01.mp3"
     },
     {
       "title": "موسیقی کاور شماره ۲",
-      "artist": "نام اجراکننده",
-      "audio": "../assets/audio/covers/cover-02.mp3"
+      "artist": "نام آهنگ‌ساز : پرهام حاجی رستمی و ماردین محمدی",
+      "audio": "../assets/audio/covers/cover-01.mp3"
     },
     {
       "title": "موسیقی کاور شماره ۳",
-      "artist": "نام اجراکننده",
-      "audio": "../assets/audio/covers/cover-03.mp3"
+      "artist": "نام آهنگ‌ساز : پرهام حاجی رستمی و ماردین محمدی",
+      "audio": "../assets/audio/covers/cover-01.mp3"
+    },
+    {
+      "title": "موسیقی کاور شماره ۴",
+      "artist": "نام آهنگ‌ساز : پرهام حاجی رستمی و ماردین محمدی",
+      "audio": "../assets/audio/covers/cover-01.mp3"
     }
   ]
 }

@@ -8,7 +8,7 @@
     {
       "title": "تیزر شماره ۲",
       "video": "../assets/videos/teasers/teaser-02.mp4",
-      "thumbnail": "../assets/videos/teasers/teaser-02.jpg"
+      "thumbnail": "../assets/videos/teasers/teaser-01.jpg"
     }
   ],
   "videoArts": [
@@ -20,7 +20,12 @@
     {
       "title": "ویدیو آرت شماره ۲",
       "video": "../assets/videos/video-arts/video-art-02.mp4",
-      "thumbnail": "../assets/videos/video-arts/video-art-02.jpg"
+      "thumbnail": "../assets/videos/video-arts/video-art-01.jpg"
+    },
+    {
+      "title": "ویدیو آرت شماره ۳",
+      "video": "../assets/videos/video-arts/video-art-03.mp4",
+      "thumbnail": "../assets/videos/video-arts/video-art-01.jpg"
     }
   ]
 }

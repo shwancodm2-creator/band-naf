@@ -2382,3 +2382,111 @@ footer {
 #selectedPersonDescription {
   white-space: pre-line;
 }
+/* =========================================
+   SCRIPT EXCERPT SELECTOR
+========================================= */
+
+.script-intro {
+  color: rgba(255, 255, 255, 0.55);
+  margin-bottom: 35px;
+  line-height: 2;
+}
+
+.script-sections {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin: 35px 0;
+}
+
+.script-section-button {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 12px;
+  min-height: 115px;
+  padding: 22px 25px;
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  color: #fff;
+  font-family: inherit;
+  text-align: right;
+  cursor: pointer;
+  transition: 0.35s ease;
+}
+
+.script-section-button span {
+  color: rgba(255, 255, 255, 0.4);
+  font-family: Arial, sans-serif;
+  font-size: 10px;
+  letter-spacing: 3px;
+  direction: ltr;
+}
+
+.script-section-button:hover {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.55);
+  transform: translateY(-3px);
+}
+
+.script-section-button.active {
+  background: rgba(255, 255, 255, 0.09);
+  border-color: #fff;
+}
+
+.script-section-button.active span {
+  color: #fff;
+}
+
+.script-reading-area {
+  margin-top: 45px;
+  padding: 30px;
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  line-height: 2.5;
+}
+
+.script-reading-area h3 {
+  margin: 0 0 25px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+  color: #fff;
+}
+
+@media (max-width: 600px) {
+  .script-sections {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .script-section-button {
+    min-height: 90px;
+    padding: 18px 20px;
+  }
+
+  .script-reading-area {
+    padding: 20px;
+  }
+}
+
+/* فاصله و ظاهر دیالوگ‌های نمایشنامه */
+
+.script-dialogue-line {
+  color: rgba(255, 255, 255, 0.78);
+  line-height: 2.5;
+  margin: 0 0 18px;
+  white-space: pre-line;
+  text-align: right;
+}
+
+.script-speaker {
+  color: #fff;
+  font-weight: 700;
+  margin-left: 5px;
+}
+
+.script-dialogue-line:last-child {
+  margin-bottom: 0;
+}

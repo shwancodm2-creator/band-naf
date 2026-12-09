@@ -25,8 +25,6 @@ async function loadVideosData() {
     }
 
     videosData = await response.json();
-
-    renderCategory("teasers");
   } catch (error) {
     console.error("Videos data error:", error);
 

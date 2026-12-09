@@ -92,8 +92,6 @@ async function loadGalleryData() {
     }
 
     galleryData = await response.json();
-
-    renderCategory("artworks");
   } catch (error) {
     console.error("Gallery data error:", error);
     explorer.hidden = true;
@@ -110,6 +108,10 @@ function renderImage(index) {
   currentIndex = index;
 
   const image = images[index];
+
+  selectedImage.loading = "eager";
+  selectedImage.fetchPriority = "high";
+  selectedImage.decoding = "async";
 
   selectedImage.src = image.image;
   selectedImage.alt = "تصویر گالری";

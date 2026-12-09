@@ -5,9 +5,8 @@ window.addEventListener("load", () => {
   window.setTimeout(() => {
     document.getElementById("loader")?.classList.add("hide");
     document.body.classList.remove("loading");
-  }, 3000);
+  }, 1800);
 });
-
 /* ==================================================
        2. نمایش عناصر هنگام اسکرول
     ================================================== */
@@ -45,10 +44,17 @@ aboutTabs.forEach((tab) => {
 
     aboutPanels.forEach((panel) => {
       panel.classList.remove("active");
+      panel.hidden = true;
     });
 
     tab.classList.add("active");
-    document.getElementById(target).classList.add("active");
+
+    const selectedPanel = document.getElementById(target);
+
+    if (selectedPanel) {
+      selectedPanel.hidden = false;
+      selectedPanel.classList.add("active");
+    }
   });
 });
 /* ==================================================

@@ -25,8 +25,6 @@ async function loadMusicData() {
     }
 
     musicData = await response.json();
-
-    renderCategory("original");
   } catch (error) {
     console.error("Music data error:", error);
 

@@ -30,8 +30,6 @@ async function loadCastData() {
     }
 
     castData = await response.json();
-
-    renderCategory("actors");
   } catch (error) {
     console.error("Cast data error:", error);
     explorer.hidden = true;

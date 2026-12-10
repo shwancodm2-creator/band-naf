@@ -21,6 +21,60 @@ const nextButton = document.getElementById("castNext");
 let currentCategory = "actors";
 let currentIndex = 0;
 
+/* =========================================
+   مدیریت نمایش تمام‌صفحه پروفایل
+========================================= */
+
+const castLightbox = document.getElementById("castLightbox");
+const lightboxClose = document.getElementById("castLightboxClose");
+
+const lightboxImage = document.getElementById("lightboxPersonImage");
+const lightboxName = document.getElementById("lightboxPersonName");
+const lightboxRole = document.getElementById("lightboxPersonRole");
+const lightboxDescription = document.getElementById(
+  "lightboxPersonDescription",
+);
+
+// باز کردن پروفایل با کلیک روی عکس اصلی
+selectedImage.addEventListener("click", () => {
+  const people = castData[currentCategory];
+  const person = people[currentIndex];
+
+  if (!person) return;
+
+  lightboxImage.src = person.image;
+  lightboxImage.alt = person.name;
+
+  lightboxName.textContent = person.name;
+  lightboxRole.textContent = person.role;
+  lightboxDescription.textContent = person.description;
+
+  castLightbox.hidden = false;
+  document.body.classList.add("cast-lightbox-open");
+});
+
+// بستن نمایشگر
+function closeCastLightbox() {
+  castLightbox.hidden = true;
+  document.body.classList.remove("cast-lightbox-open");
+}
+
+lightboxClose.addEventListener("click", closeCastLightbox);
+
+// بستن با کلیک روی فضای بیرونی
+castLightbox.addEventListener("click", (event) => {
+  if (event.target === castLightbox) {
+    closeCastLightbox();
+  }
+});
+
+// بستن با کلید Escape
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape" && !castLightbox.hidden) {
+    closeCastLightbox();
+  }
+});
+
 async function loadCastData() {
   try {
     const response = await fetch("../assets/data/cast.json");

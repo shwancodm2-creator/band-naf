@@ -97,15 +97,37 @@
 
     <footer>
       <span
-        >All material and intellectual rights to this work belong to the
-        UMBILICAL CORD Development & Programming TEAM ©</span
+        >© All material and intellectual rights to this work belong to the
+        UMBILICAL CORD Development & Programming TEAM </span
       >
       <span
-        >کلیه حقوق مادی و معنوی این اثر متعلق به تیم توسعه و برنامه‌نویسی بند
-        ناف است ©</span
+        >کلیه حقوق مادی و معنوی این اثر متعلق به تیم توسعه و برنامه‌نویسی بند©  
+        ناف است </span
       >
     </footer>
+    <!-- نمایش تمام‌صفحه پروفایل -->
+<div class="cast-lightbox" id="castLightbox" hidden>
+  <button
+    class="cast-lightbox-close"
+    id="castLightboxClose"
+    type="button"
+    aria-label="بستن"
+  >
+    ×
+  </button>
 
+  <div class="cast-lightbox-content">
+    <div class="cast-lightbox-image-wrap">
+      <img id="lightboxPersonImage" src="" alt="" />
+    </div>
+
+    <div class="cast-lightbox-info">
+      <span id="lightboxPersonRole"></span>
+      <h2 id="lightboxPersonName"></h2>
+      <p id="lightboxPersonDescription"></p>
+    </div>
+  </div>
+</div>
     <script src="../js/main.js" defer></script>
     <script src="../js/cast.js" defer></script>
   </body>

@@ -55,6 +55,24 @@
     },
     {
       "image": "../assets/images/gallery/performances/performance-12.jpg"
+    },
+    {
+      "image": "../assets/images/gallery/performances/performance-13.jpg"
+    },
+    {
+      "image": "../assets/images/gallery/performances/performance-14.jpg"
+    },
+    {
+      "image": "../assets/images/gallery/performances/performance-15.jpg"
+    },
+    {
+      "image": "../assets/images/gallery/performances/performance-16.jpg"
+    },
+    {
+      "image": "../assets/images/gallery/performances/performance-17.jpg"
+    },
+    {
+      "image": "../assets/images/gallery/performances/performance-18.jpg"
     }
   ],
   "backstage": [
@@ -66,6 +84,12 @@
     },
     {
       "image": "../assets/images/gallery/backstage/backstage-03.jpg"
+    },
+    {
+      "image": "../assets/images/gallery/backstage/backstage-04.jpg"
+    },
+    {
+      "image": "../assets/images/gallery/backstage/backstage-05.jpg"
     }
   ]
 }
